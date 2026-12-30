@@ -1,3 +1,28 @@
+# Our solution
+
+Model: Qwen3-1.7B fine-tuned with LoRA (rank 16).
+Data: 8,000 official puzzles (seed 0) and 2,000 generated ranking puzzles.
+Training: 1 epoch, learning rate 2e-4, batch 2 x 8 accumulation, FP16,
+625 steps on a Kaggle Tesla T4.
+
+## How to reproduce
+1. Run generate_data.py to create the puzzles.
+2. On Kaggle, attach the starter kit, the puzzles and Qwen3-1.7B.
+3. Run train_notebook.ipynb (it removes the old torchao package first).
+
+## Weights
+Link: https://www.kaggle.com/datasets/vasundharai/innovaition-weights
+Parameters: 1720574976
+
+SHA-256:
+base/model-00001-of-00002.safetensors
+169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5
+
+base/model-00002-of-00002.safetensors
+912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9
+
+adapter/adapter_model.safetensors
+204ec5b93e43e8c3f11a661c0acba909d5c08c146778c0ae4e33548aed9f9f6d
 # Small Brain, Big Reasoning: starter kit
 
 Innov-AI-tion 2027 · Elan & nVision 2027, IIT Hyderabad · Epoch, IITH. The problem statement (PS) is binding.
