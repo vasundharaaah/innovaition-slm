@@ -10,11 +10,22 @@ Training: 1 epoch, learning rate 2e-4, batch 2 x 8 accumulation, FP16,
 2. On Kaggle, attach the starter kit, the puzzles and Qwen3-1.7B.
 3. Run train_notebook.ipynb (it removes the old torchao package first).
 
+## Inference
+Download the weights into weights/ (base/ and adapter/), then run:
+
+```
+pip install -r requirements.txt
+python solve.py --input test_inputs.jsonl --output-dir out/ --weights-dir weights/
+```
+
 ## Weights
-Link: https://www.kaggle.com/datasets/vasundharai/innovaition-weights
+Link: https://kaggle.com/datasets/7eea69005f0e4647849cab3a4d8e0be65c2fddc819ea98d6816914089d2b9ff1
+
 Parameters: 1720574976
 
 SHA-256:
+
+```
 base/model-00001-of-00002.safetensors
 169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5
 
@@ -23,6 +34,9 @@ base/model-00002-of-00002.safetensors
 
 adapter/adapter_model.safetensors
 204ec5b93e43e8c3f11a661c0acba909d5c08c146778c0ae4e33548aed9f9f6d
+```
+
+---
 # Small Brain, Big Reasoning: starter kit
 
 Innov-AI-tion 2027 · Elan & nVision 2027, IIT Hyderabad · Epoch, IITH. The problem statement (PS) is binding.
