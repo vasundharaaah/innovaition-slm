@@ -1,10 +1,10 @@
 {
- "command": "/kaggle/working/kit/train_sft.py --model /kaggle/input/models/qwen-lm/qwen-3/transformers/1.7b/1 --train /kaggle/working/kit/data/train.jsonl --out /kaggle/working/runs/sft --n 2000 --micro-bs 2 --grad-accum 8",
+ "command": "/kaggle/working/kit/train_sft.py --model /kaggle/input/models/qwen-lm/qwen-3/transformers/1.7b/1 --train /kaggle/working/mix.jsonl --out /kaggle/working/runs/sft --n 10000 --micro-bs 2 --grad-accum 8",
  "args": {
   "model": "/kaggle/input/models/qwen-lm/qwen-3/transformers/1.7b/1",
-  "train": "/kaggle/working/kit/data/train.jsonl",
+  "train": "/kaggle/working/mix.jsonl",
   "out": "/kaggle/working/runs/sft",
-  "n": 2000,
+  "n": 10000,
   "epochs": 1.0,
   "lr": 0.0002,
   "rank": 16,
